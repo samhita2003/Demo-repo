@@ -1,3 +1,3 @@
 # Demo-repo
 
-This is a demo one
+This is a demo repository
